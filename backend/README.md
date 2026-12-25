@@ -156,6 +156,6 @@ QR_BASE_URL=http://localhost:8000
 
 ## License
 
-MIT
+MITNC-1.1, in [`LICENSE`](../LICENSE).
 
 ---
